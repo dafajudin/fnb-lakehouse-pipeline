@@ -1,0 +1,8 @@
+menu_id,menu_name,category,selling_price,cogs,is_active
+MN-01,Nasi Goreng Spesial,Makanan,32000,14000,True
+MN-02,Ayam Geprek Sambal Matah,Makanan,28000,12500,True
+MN-03,Mie Tek-Tek Kuah,Makanan,26000,11000,True
+MN-04,Bakso Urat Jumbo,Makanan,30000,13500,True
+MN-05,Es Kopi Susu Gula Aren,Minuman,22000,7500,True
+MN-06,Es Teh Manis Jumbo,Minuman,10000,2500,True
+MN-07,Paket Hemat Kenyang,Paket,45000,19000,True

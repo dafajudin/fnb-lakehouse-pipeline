@@ -1,0 +1,2650 @@
+[
+  {
+    "order_item_id": "ORD-20261220-0001-I1",
+    "order_id": "ORD-20261220-0001",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0002-I1",
+    "order_id": "ORD-20261220-0002",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 33000
+  },
+  {
+    "order_item_id": "ORD-20261220-0002-I2",
+    "order_id": "ORD-20261220-0002",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0003-I1",
+    "order_id": "ORD-20261220-0003",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0004-I1",
+    "order_id": "ORD-20261220-0004",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0004-I2",
+    "order_id": "ORD-20261220-0004",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0005-I1",
+    "order_id": "ORD-20261220-0005",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0005-I2",
+    "order_id": "ORD-20261220-0005",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0005-I3",
+    "order_id": "ORD-20261220-0005",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0006-I1",
+    "order_id": "ORD-20261220-0006",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 12800
+  },
+  {
+    "order_item_id": "ORD-20261220-0006-I2",
+    "order_id": "ORD-20261220-0006",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0007-I1",
+    "order_id": "ORD-20261220-0007",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0008-I1",
+    "order_id": "ORD-20261220-0008",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0009-I1",
+    "order_id": "ORD-20261220-0009",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0009-I2",
+    "order_id": "ORD-20261220-0009",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0010-I1",
+    "order_id": "ORD-20261220-0010",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0010-I2",
+    "order_id": "ORD-20261220-0010",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0010-I3",
+    "order_id": "ORD-20261220-0010",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0011-I1",
+    "order_id": "ORD-20261220-0011",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 51000
+  },
+  {
+    "order_item_id": "ORD-20261220-0011-I2",
+    "order_id": "ORD-20261220-0011",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0011-I3",
+    "order_id": "ORD-20261220-0011",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0012-I1",
+    "order_id": "ORD-20261220-0012",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0012-I2",
+    "order_id": "ORD-20261220-0012",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0012-I3",
+    "order_id": "ORD-20261220-0012",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0013-I1",
+    "order_id": "ORD-20261220-0013",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0014-I1",
+    "order_id": "ORD-20261220-0014",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0015-I1",
+    "order_id": "ORD-20261220-0015",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0016-I1",
+    "order_id": "ORD-20261220-0016",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0017-I1",
+    "order_id": "ORD-20261220-0017",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0017-I2",
+    "order_id": "ORD-20261220-0017",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0018-I1",
+    "order_id": "ORD-20261220-0018",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0018-I2",
+    "order_id": "ORD-20261220-0018",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0019-I1",
+    "order_id": "ORD-20261220-0019",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0020-I1",
+    "order_id": "ORD-20261220-0020",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 30400
+  },
+  {
+    "order_item_id": "ORD-20261220-0020-I2",
+    "order_id": "ORD-20261220-0020",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0020-I3",
+    "order_id": "ORD-20261220-0020",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0021-I1",
+    "order_id": "ORD-20261220-0021",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0021-I2",
+    "order_id": "ORD-20261220-0021",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0022-I1",
+    "order_id": "ORD-20261220-0022",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0023-I1",
+    "order_id": "ORD-20261220-0023",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0023-I2",
+    "order_id": "ORD-20261220-0023",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0023-I3",
+    "order_id": "ORD-20261220-0023",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0024-I1",
+    "order_id": "ORD-20261220-0024",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0025-I1",
+    "order_id": "ORD-20261220-0025",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0025-I2",
+    "order_id": "ORD-20261220-0025",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0025-I3",
+    "order_id": "ORD-20261220-0025",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0026-I1",
+    "order_id": "ORD-20261220-0026",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0026-I2",
+    "order_id": "ORD-20261220-0026",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0026-I3",
+    "order_id": "ORD-20261220-0026",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0027-I1",
+    "order_id": "ORD-20261220-0027",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0028-I1",
+    "order_id": "ORD-20261220-0028",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0028-I2",
+    "order_id": "ORD-20261220-0028",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0028-I3",
+    "order_id": "ORD-20261220-0028",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0029-I1",
+    "order_id": "ORD-20261220-0029",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0029-I2",
+    "order_id": "ORD-20261220-0029",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0029-I3",
+    "order_id": "ORD-20261220-0029",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0030-I1",
+    "order_id": "ORD-20261220-0030",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0030-I2",
+    "order_id": "ORD-20261220-0030",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0031-I1",
+    "order_id": "ORD-20261220-0031",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 51400
+  },
+  {
+    "order_item_id": "ORD-20261220-0031-I2",
+    "order_id": "ORD-20261220-0031",
+    "menu_id": "MN-03",
+    "qty": 1,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0031-I3",
+    "order_id": "ORD-20261220-0031",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0032-I1",
+    "order_id": "ORD-20261220-0032",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0033-I1",
+    "order_id": "ORD-20261220-0033",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0034-I1",
+    "order_id": "ORD-20261220-0034",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0035-I1",
+    "order_id": "ORD-20261220-0035",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0035-I2",
+    "order_id": "ORD-20261220-0035",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0035-I3",
+    "order_id": "ORD-20261220-0035",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0036-I1",
+    "order_id": "ORD-20261220-0036",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 20800
+  },
+  {
+    "order_item_id": "ORD-20261220-0036-I2",
+    "order_id": "ORD-20261220-0036",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0036-I3",
+    "order_id": "ORD-20261220-0036",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0037-I1",
+    "order_id": "ORD-20261220-0037",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0037-I2",
+    "order_id": "ORD-20261220-0037",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0038-I1",
+    "order_id": "ORD-20261220-0038",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0038-I2",
+    "order_id": "ORD-20261220-0038",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0039-I1",
+    "order_id": "ORD-20261220-0039",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0040-I1",
+    "order_id": "ORD-20261220-0040",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0041-I1",
+    "order_id": "ORD-20261220-0041",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 16800
+  },
+  {
+    "order_item_id": "ORD-20261220-0042-I1",
+    "order_id": "ORD-20261220-0042",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0043-I1",
+    "order_id": "ORD-20261220-0043",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0043-I2",
+    "order_id": "ORD-20261220-0043",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0043-I3",
+    "order_id": "ORD-20261220-0043",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0044-I1",
+    "order_id": "ORD-20261220-0044",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0044-I2",
+    "order_id": "ORD-20261220-0044",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0045-I1",
+    "order_id": "ORD-20261220-0045",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0046-I1",
+    "order_id": "ORD-20261220-0046",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0046-I2",
+    "order_id": "ORD-20261220-0046",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0047-I1",
+    "order_id": "ORD-20261220-0047",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0047-I2",
+    "order_id": "ORD-20261220-0047",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0048-I1",
+    "order_id": "ORD-20261220-0048",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0048-I2",
+    "order_id": "ORD-20261220-0048",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0049-I1",
+    "order_id": "ORD-20261220-0049",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 32200
+  },
+  {
+    "order_item_id": "ORD-20261220-0049-I2",
+    "order_id": "ORD-20261220-0049",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0049-I3",
+    "order_id": "ORD-20261220-0049",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0050-I1",
+    "order_id": "ORD-20261220-0050",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0050-I2",
+    "order_id": "ORD-20261220-0050",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0051-I1",
+    "order_id": "ORD-20261220-0051",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0051-I2",
+    "order_id": "ORD-20261220-0051",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0051-I3",
+    "order_id": "ORD-20261220-0051",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0052-I1",
+    "order_id": "ORD-20261220-0052",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0053-I1",
+    "order_id": "ORD-20261220-0053",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0054-I1",
+    "order_id": "ORD-20261220-0054",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0054-I2",
+    "order_id": "ORD-20261220-0054",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0055-I1",
+    "order_id": "ORD-20261220-0055",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0056-I1",
+    "order_id": "ORD-20261220-0056",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 27000
+  },
+  {
+    "order_item_id": "ORD-20261220-0057-I1",
+    "order_id": "ORD-20261220-0057",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0057-I2",
+    "order_id": "ORD-20261220-0057",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0058-I1",
+    "order_id": "ORD-20261220-0058",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0059-I1",
+    "order_id": "ORD-20261220-0059",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0060-I1",
+    "order_id": "ORD-20261220-0060",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 35600
+  },
+  {
+    "order_item_id": "ORD-20261220-0060-I2",
+    "order_id": "ORD-20261220-0060",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0060-I3",
+    "order_id": "ORD-20261220-0060",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0061-I1",
+    "order_id": "ORD-20261220-0061",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 23200
+  },
+  {
+    "order_item_id": "ORD-20261220-0061-I2",
+    "order_id": "ORD-20261220-0061",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0062-I1",
+    "order_id": "ORD-20261220-0062",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0062-I2",
+    "order_id": "ORD-20261220-0062",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0062-I3",
+    "order_id": "ORD-20261220-0062",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0063-I1",
+    "order_id": "ORD-20261220-0063",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 27000
+  },
+  {
+    "order_item_id": "ORD-20261220-0064-I1",
+    "order_id": "ORD-20261220-0064",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 26400
+  },
+  {
+    "order_item_id": "ORD-20261220-0064-I2",
+    "order_id": "ORD-20261220-0064",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0064-I3",
+    "order_id": "ORD-20261220-0064",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0065-I1",
+    "order_id": "ORD-20261220-0065",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0066-I1",
+    "order_id": "ORD-20261220-0066",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0066-I2",
+    "order_id": "ORD-20261220-0066",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0067-I1",
+    "order_id": "ORD-20261220-0067",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0068-I1",
+    "order_id": "ORD-20261220-0068",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0069-I1",
+    "order_id": "ORD-20261220-0069",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 33600
+  },
+  {
+    "order_item_id": "ORD-20261220-0069-I2",
+    "order_id": "ORD-20261220-0069",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0069-I3",
+    "order_id": "ORD-20261220-0069",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0070-I1",
+    "order_id": "ORD-20261220-0070",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 20200
+  },
+  {
+    "order_item_id": "ORD-20261220-0070-I2",
+    "order_id": "ORD-20261220-0070",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0070-I3",
+    "order_id": "ORD-20261220-0070",
+    "menu_id": "MN-03",
+    "qty": 1,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0071-I1",
+    "order_id": "ORD-20261220-0071",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0071-I2",
+    "order_id": "ORD-20261220-0071",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0072-I1",
+    "order_id": "ORD-20261220-0072",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0072-I2",
+    "order_id": "ORD-20261220-0072",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0073-I1",
+    "order_id": "ORD-20261220-0073",
+    "menu_id": "MN-03",
+    "qty": 1,
+    "unit_price": 26000,
+    "discount_amount": 24400
+  },
+  {
+    "order_item_id": "ORD-20261220-0073-I2",
+    "order_id": "ORD-20261220-0073",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0074-I1",
+    "order_id": "ORD-20261220-0074",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0074-I2",
+    "order_id": "ORD-20261220-0074",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0074-I3",
+    "order_id": "ORD-20261220-0074",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0075-I1",
+    "order_id": "ORD-20261220-0075",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0075-I2",
+    "order_id": "ORD-20261220-0075",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0076-I1",
+    "order_id": "ORD-20261220-0076",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 22000
+  },
+  {
+    "order_item_id": "ORD-20261220-0076-I2",
+    "order_id": "ORD-20261220-0076",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0077-I1",
+    "order_id": "ORD-20261220-0077",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0077-I2",
+    "order_id": "ORD-20261220-0077",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0077-I3",
+    "order_id": "ORD-20261220-0077",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0078-I1",
+    "order_id": "ORD-20261220-0078",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0079-I1",
+    "order_id": "ORD-20261220-0079",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0079-I2",
+    "order_id": "ORD-20261220-0079",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0080-I1",
+    "order_id": "ORD-20261220-0080",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 11200
+  },
+  {
+    "order_item_id": "ORD-20261220-0081-I1",
+    "order_id": "ORD-20261220-0081",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0081-I2",
+    "order_id": "ORD-20261220-0081",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0081-I3",
+    "order_id": "ORD-20261220-0081",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0082-I1",
+    "order_id": "ORD-20261220-0082",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0083-I1",
+    "order_id": "ORD-20261220-0083",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0083-I2",
+    "order_id": "ORD-20261220-0083",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0083-I3",
+    "order_id": "ORD-20261220-0083",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0084-I1",
+    "order_id": "ORD-20261220-0084",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0084-I2",
+    "order_id": "ORD-20261220-0084",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0085-I1",
+    "order_id": "ORD-20261220-0085",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0086-I1",
+    "order_id": "ORD-20261220-0086",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0086-I2",
+    "order_id": "ORD-20261220-0086",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0086-I3",
+    "order_id": "ORD-20261220-0086",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0087-I1",
+    "order_id": "ORD-20261220-0087",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 47600
+  },
+  {
+    "order_item_id": "ORD-20261220-0087-I2",
+    "order_id": "ORD-20261220-0087",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0087-I3",
+    "order_id": "ORD-20261220-0087",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0088-I1",
+    "order_id": "ORD-20261220-0088",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0089-I1",
+    "order_id": "ORD-20261220-0089",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0089-I2",
+    "order_id": "ORD-20261220-0089",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0089-I3",
+    "order_id": "ORD-20261220-0089",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0090-I1",
+    "order_id": "ORD-20261220-0090",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0090-I2",
+    "order_id": "ORD-20261220-0090",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0091-I1",
+    "order_id": "ORD-20261220-0091",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0092-I1",
+    "order_id": "ORD-20261220-0092",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0092-I2",
+    "order_id": "ORD-20261220-0092",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0093-I1",
+    "order_id": "ORD-20261220-0093",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 32800
+  },
+  {
+    "order_item_id": "ORD-20261220-0093-I2",
+    "order_id": "ORD-20261220-0093",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0093-I3",
+    "order_id": "ORD-20261220-0093",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0094-I1",
+    "order_id": "ORD-20261220-0094",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0094-I2",
+    "order_id": "ORD-20261220-0094",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0094-I3",
+    "order_id": "ORD-20261220-0094",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0095-I1",
+    "order_id": "ORD-20261220-0095",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 11600
+  },
+  {
+    "order_item_id": "ORD-20261220-0095-I2",
+    "order_id": "ORD-20261220-0095",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0096-I1",
+    "order_id": "ORD-20261220-0096",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 26400
+  },
+  {
+    "order_item_id": "ORD-20261220-0096-I2",
+    "order_id": "ORD-20261220-0096",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0096-I3",
+    "order_id": "ORD-20261220-0096",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0097-I1",
+    "order_id": "ORD-20261220-0097",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0098-I1",
+    "order_id": "ORD-20261220-0098",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0098-I2",
+    "order_id": "ORD-20261220-0098",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0098-I3",
+    "order_id": "ORD-20261220-0098",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0099-I1",
+    "order_id": "ORD-20261220-0099",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0099-I2",
+    "order_id": "ORD-20261220-0099",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0099-I3",
+    "order_id": "ORD-20261220-0099",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0100-I1",
+    "order_id": "ORD-20261220-0100",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0101-I1",
+    "order_id": "ORD-20261220-0101",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0101-I2",
+    "order_id": "ORD-20261220-0101",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0101-I3",
+    "order_id": "ORD-20261220-0101",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0102-I1",
+    "order_id": "ORD-20261220-0102",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 33600
+  },
+  {
+    "order_item_id": "ORD-20261220-0102-I2",
+    "order_id": "ORD-20261220-0102",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0103-I1",
+    "order_id": "ORD-20261220-0103",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0103-I2",
+    "order_id": "ORD-20261220-0103",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0103-I3",
+    "order_id": "ORD-20261220-0103",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0104-I1",
+    "order_id": "ORD-20261220-0104",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0104-I2",
+    "order_id": "ORD-20261220-0104",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0104-I3",
+    "order_id": "ORD-20261220-0104",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0105-I1",
+    "order_id": "ORD-20261220-0105",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0105-I2",
+    "order_id": "ORD-20261220-0105",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0106-I1",
+    "order_id": "ORD-20261220-0106",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0106-I2",
+    "order_id": "ORD-20261220-0106",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0107-I1",
+    "order_id": "ORD-20261220-0107",
+    "menu_id": "MN-05",
+    "qty": 2,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0107-I2",
+    "order_id": "ORD-20261220-0107",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0108-I1",
+    "order_id": "ORD-20261220-0108",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 47800
+  },
+  {
+    "order_item_id": "ORD-20261220-0108-I2",
+    "order_id": "ORD-20261220-0108",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0108-I3",
+    "order_id": "ORD-20261220-0108",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0109-I1",
+    "order_id": "ORD-20261220-0109",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0110-I1",
+    "order_id": "ORD-20261220-0110",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0111-I1",
+    "order_id": "ORD-20261220-0111",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0111-I2",
+    "order_id": "ORD-20261220-0111",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0112-I1",
+    "order_id": "ORD-20261220-0112",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 25400
+  },
+  {
+    "order_item_id": "ORD-20261220-0112-I2",
+    "order_id": "ORD-20261220-0112",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0112-I3",
+    "order_id": "ORD-20261220-0112",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0113-I1",
+    "order_id": "ORD-20261220-0113",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 12400
+  },
+  {
+    "order_item_id": "ORD-20261220-0113-I2",
+    "order_id": "ORD-20261220-0113",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0114-I1",
+    "order_id": "ORD-20261220-0114",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0114-I2",
+    "order_id": "ORD-20261220-0114",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0115-I1",
+    "order_id": "ORD-20261220-0115",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0115-I2",
+    "order_id": "ORD-20261220-0115",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0115-I3",
+    "order_id": "ORD-20261220-0115",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0116-I1",
+    "order_id": "ORD-20261220-0116",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 18400
+  },
+  {
+    "order_item_id": "ORD-20261220-0116-I2",
+    "order_id": "ORD-20261220-0116",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0117-I1",
+    "order_id": "ORD-20261220-0117",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0118-I1",
+    "order_id": "ORD-20261220-0118",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 27200
+  },
+  {
+    "order_item_id": "ORD-20261220-0118-I2",
+    "order_id": "ORD-20261220-0118",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0118-I3",
+    "order_id": "ORD-20261220-0118",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0119-I1",
+    "order_id": "ORD-20261220-0119",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0120-I1",
+    "order_id": "ORD-20261220-0120",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0120-I2",
+    "order_id": "ORD-20261220-0120",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0121-I1",
+    "order_id": "ORD-20261220-0121",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0121-I2",
+    "order_id": "ORD-20261220-0121",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0122-I1",
+    "order_id": "ORD-20261220-0122",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0122-I2",
+    "order_id": "ORD-20261220-0122",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0123-I1",
+    "order_id": "ORD-20261220-0123",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0124-I1",
+    "order_id": "ORD-20261220-0124",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0124-I2",
+    "order_id": "ORD-20261220-0124",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0124-I3",
+    "order_id": "ORD-20261220-0124",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0125-I1",
+    "order_id": "ORD-20261220-0125",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0125-I2",
+    "order_id": "ORD-20261220-0125",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0126-I1",
+    "order_id": "ORD-20261220-0126",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0126-I2",
+    "order_id": "ORD-20261220-0126",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0126-I3",
+    "order_id": "ORD-20261220-0126",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0127-I1",
+    "order_id": "ORD-20261220-0127",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0128-I1",
+    "order_id": "ORD-20261220-0128",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0129-I1",
+    "order_id": "ORD-20261220-0129",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0130-I1",
+    "order_id": "ORD-20261220-0130",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0130-I2",
+    "order_id": "ORD-20261220-0130",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0131-I1",
+    "order_id": "ORD-20261220-0131",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0131-I2",
+    "order_id": "ORD-20261220-0131",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0132-I1",
+    "order_id": "ORD-20261220-0132",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0133-I1",
+    "order_id": "ORD-20261220-0133",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0133-I2",
+    "order_id": "ORD-20261220-0133",
+    "menu_id": "MN-02",
+    "qty": 1,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0134-I1",
+    "order_id": "ORD-20261220-0134",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 23800
+  },
+  {
+    "order_item_id": "ORD-20261220-0134-I2",
+    "order_id": "ORD-20261220-0134",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0134-I3",
+    "order_id": "ORD-20261220-0134",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0135-I1",
+    "order_id": "ORD-20261220-0135",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 17600
+  },
+  {
+    "order_item_id": "ORD-20261220-0135-I2",
+    "order_id": "ORD-20261220-0135",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0136-I1",
+    "order_id": "ORD-20261220-0136",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 32400
+  },
+  {
+    "order_item_id": "ORD-20261220-0136-I2",
+    "order_id": "ORD-20261220-0136",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0137-I1",
+    "order_id": "ORD-20261220-0137",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0137-I2",
+    "order_id": "ORD-20261220-0137",
+    "menu_id": "MN-03",
+    "qty": 1,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0137-I3",
+    "order_id": "ORD-20261220-0137",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0138-I1",
+    "order_id": "ORD-20261220-0138",
+    "menu_id": "MN-03",
+    "qty": 1,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0138-I2",
+    "order_id": "ORD-20261220-0138",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0139-I1",
+    "order_id": "ORD-20261220-0139",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 11200
+  },
+  {
+    "order_item_id": "ORD-20261220-0140-I1",
+    "order_id": "ORD-20261220-0140",
+    "menu_id": "MN-03",
+    "qty": 1,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0140-I2",
+    "order_id": "ORD-20261220-0140",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0140-I3",
+    "order_id": "ORD-20261220-0140",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0141-I1",
+    "order_id": "ORD-20261220-0141",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0141-I2",
+    "order_id": "ORD-20261220-0141",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0142-I1",
+    "order_id": "ORD-20261220-0142",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0142-I2",
+    "order_id": "ORD-20261220-0142",
+    "menu_id": "MN-04",
+    "qty": 3,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0143-I1",
+    "order_id": "ORD-20261220-0143",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0144-I1",
+    "order_id": "ORD-20261220-0144",
+    "menu_id": "MN-06",
+    "qty": 3,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0145-I1",
+    "order_id": "ORD-20261220-0145",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0145-I2",
+    "order_id": "ORD-20261220-0145",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0146-I1",
+    "order_id": "ORD-20261220-0146",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0146-I2",
+    "order_id": "ORD-20261220-0146",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0146-I3",
+    "order_id": "ORD-20261220-0146",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0147-I1",
+    "order_id": "ORD-20261220-0147",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 11200
+  },
+  {
+    "order_item_id": "ORD-20261220-0148-I1",
+    "order_id": "ORD-20261220-0148",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0148-I2",
+    "order_id": "ORD-20261220-0148",
+    "menu_id": "MN-01",
+    "qty": 3,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0149-I1",
+    "order_id": "ORD-20261220-0149",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 23200
+  },
+  {
+    "order_item_id": "ORD-20261220-0149-I2",
+    "order_id": "ORD-20261220-0149",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0150-I1",
+    "order_id": "ORD-20261220-0150",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0150-I2",
+    "order_id": "ORD-20261220-0150",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0150-I3",
+    "order_id": "ORD-20261220-0150",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0151-I1",
+    "order_id": "ORD-20261220-0151",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0151-I2",
+    "order_id": "ORD-20261220-0151",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0152-I1",
+    "order_id": "ORD-20261220-0152",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0152-I2",
+    "order_id": "ORD-20261220-0152",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0153-I1",
+    "order_id": "ORD-20261220-0153",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0153-I2",
+    "order_id": "ORD-20261220-0153",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0153-I3",
+    "order_id": "ORD-20261220-0153",
+    "menu_id": "MN-01",
+    "qty": 2,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0154-I1",
+    "order_id": "ORD-20261220-0154",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0155-I1",
+    "order_id": "ORD-20261220-0155",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 13000
+  },
+  {
+    "order_item_id": "ORD-20261220-0155-I2",
+    "order_id": "ORD-20261220-0155",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0156-I1",
+    "order_id": "ORD-20261220-0156",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 10400
+  },
+  {
+    "order_item_id": "ORD-20261220-0157-I1",
+    "order_id": "ORD-20261220-0157",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0157-I2",
+    "order_id": "ORD-20261220-0157",
+    "menu_id": "MN-04",
+    "qty": 1,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0158-I1",
+    "order_id": "ORD-20261220-0158",
+    "menu_id": "MN-01",
+    "qty": 1,
+    "unit_price": 32000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0158-I2",
+    "order_id": "ORD-20261220-0158",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0158-I3",
+    "order_id": "ORD-20261220-0158",
+    "menu_id": "MN-07",
+    "qty": 3,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0159-I1",
+    "order_id": "ORD-20261220-0159",
+    "menu_id": "MN-05",
+    "qty": 1,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0159-I2",
+    "order_id": "ORD-20261220-0159",
+    "menu_id": "MN-07",
+    "qty": 2,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0160-I1",
+    "order_id": "ORD-20261220-0160",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0160-I2",
+    "order_id": "ORD-20261220-0160",
+    "menu_id": "MN-02",
+    "qty": 2,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0160-I3",
+    "order_id": "ORD-20261220-0160",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0161-I1",
+    "order_id": "ORD-20261220-0161",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 17200
+  },
+  {
+    "order_item_id": "ORD-20261220-0161-I2",
+    "order_id": "ORD-20261220-0161",
+    "menu_id": "MN-05",
+    "qty": 3,
+    "unit_price": 22000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0162-I1",
+    "order_id": "ORD-20261220-0162",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 10000
+  },
+  {
+    "order_item_id": "ORD-20261220-0162-I2",
+    "order_id": "ORD-20261220-0162",
+    "menu_id": "MN-03",
+    "qty": 3,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0162-I3",
+    "order_id": "ORD-20261220-0162",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0163-I1",
+    "order_id": "ORD-20261220-0163",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0164-I1",
+    "order_id": "ORD-20261220-0164",
+    "menu_id": "MN-03",
+    "qty": 2,
+    "unit_price": 26000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0165-I1",
+    "order_id": "ORD-20261220-0165",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 37800
+  },
+  {
+    "order_item_id": "ORD-20261220-0165-I2",
+    "order_id": "ORD-20261220-0165",
+    "menu_id": "MN-02",
+    "qty": 3,
+    "unit_price": 28000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0165-I3",
+    "order_id": "ORD-20261220-0165",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0166-I1",
+    "order_id": "ORD-20261220-0166",
+    "menu_id": "MN-06",
+    "qty": 2,
+    "unit_price": 10000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0167-I1",
+    "order_id": "ORD-20261220-0167",
+    "menu_id": "MN-07",
+    "qty": 1,
+    "unit_price": 45000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0168-I1",
+    "order_id": "ORD-20261220-0168",
+    "menu_id": "MN-04",
+    "qty": 2,
+    "unit_price": 30000,
+    "discount_amount": 0
+  },
+  {
+    "order_item_id": "ORD-20261220-0168-I2",
+    "order_id": "ORD-20261220-0168",
+    "menu_id": "MN-06",
+    "qty": 1,
+    "unit_price": 10000,
+    "discount_amount": 0
+  }
+]

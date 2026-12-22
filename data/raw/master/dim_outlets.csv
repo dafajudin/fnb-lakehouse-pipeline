@@ -1,0 +1,6 @@
+outlet_id,outlet_name,brand_name,city,opened_date,is_active
+OUT-01,Warung Nusantara - Tebet,Warung Nusantara,Jakarta Selatan,2023-01-15,True
+OUT-02,Warung Nusantara - Kemang,Warung Nusantara,Jakarta Selatan,2023-06-01,True
+OUT-03,Kopi Senja - Cipayung,Kopi Senja,Jakarta Timur,2024-02-10,True
+OUT-04,Kopi Senja - Depok,Kopi Senja,Depok,2024-08-20,True
+OUT-05,Bakso Mantap - Bekasi,Bakso Mantap,Bekasi,2025-01-05,True

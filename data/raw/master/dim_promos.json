@@ -1,0 +1,29 @@
+[
+  {
+    "promo_id": "PRM-HEMAT20",
+    "promo_name": "Diskon Gajian 20%",
+    "discount_type": "PERCENT",
+    "discount_value": 20,
+    "min_spend": 50000,
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-31",
+    "applicable_channels": [
+      "gofood",
+      "grabfood",
+      "shopeefood"
+    ]
+  },
+  {
+    "promo_id": "PRM-POTONG10K",
+    "promo_name": "Potongan Dine-In 10rb",
+    "discount_type": "FIXED",
+    "discount_value": 10000,
+    "min_spend": 60000,
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-31",
+    "applicable_channels": [
+      "dine_in",
+      "takeaway"
+    ]
+  }
+]

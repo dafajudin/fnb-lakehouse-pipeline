@@ -1,0 +1,1232 @@
+[
+  {
+    "order_id": "ORD-20261214-0001",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 13:14:08",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0002",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 13:55:00",
+    "channel": "GoFood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0003",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 19:46:29",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "refunded",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0004",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 19:05:54",
+    "channel": "grabfood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0005",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 17:15:10",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0006",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 20:36:56",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0007",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 18:23:14",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0008",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 21:33:16",
+    "channel": "takeaway",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0009",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 15:29:00",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0010",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 12:49:59",
+    "channel": "takeaway",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0011",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 20:05:46",
+    "channel": "shopeefood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0012",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 18:23:28",
+    "channel": "takeaway",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0013",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 11:40:03",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0014",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 19:12:06",
+    "channel": "Grab",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0015",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 12:28:08",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0016",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 17:00:05",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0017",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 14:59:50",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0018",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 18:32:58",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0019",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 18:26:42",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0020",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 19:04:00",
+    "channel": "takeaway",
+    "promo_id": "PRM-POTONG10K",
+    "status": "refunded",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0021",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 14:10:28",
+    "channel": "shopeefood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0022",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 12:35:09",
+    "channel": "Dine-In",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0023",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 19:40:16",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0024",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 13:57:59",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0025",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 20:15:55",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0026",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 19:06:24",
+    "channel": "takeaway",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0027",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 12:21:17",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "cancelled",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0028",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 13:37:16",
+    "channel": "shopeefood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0029",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 15:33:59",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0030",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 18:20:25",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0031",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 10:18:13",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0032",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 18:39:21",
+    "channel": "takeaway",
+    "promo_id": null,
+    "status": "cancelled",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0033",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 16:54:49",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0034",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 19:44:33",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0035",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 19:32:27",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0036",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 12:28:04",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0037",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 14:34:29",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0038",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 14:57:53",
+    "channel": "takeaway",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0039",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-13 20:39:34",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0040",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 13:56:24",
+    "channel": "gofood",
+    "promo_id": "",
+    "status": "cancelled",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0041",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 18:48:01",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0042",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 16:16:49",
+    "channel": "shopeefood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0043",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 12:37:44",
+    "channel": "shopeefood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0044",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 10:26:52",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0045",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 19:17:20",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0046",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 19:11:31",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0047",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 19:44:30",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0048",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 13:47:35",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0049",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 16:46:37",
+    "channel": "DI",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0050",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 11:18:44",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0051",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 16:52:04",
+    "channel": "shopeefood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0052",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 18:49:33",
+    "channel": "gofood",
+    "promo_id": "",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0053",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 13:05:10",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0054",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 18:29:04",
+    "channel": "grabfood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "cancelled",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0055",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 19:38:47",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "cancelled",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0056",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 11:27:47",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0057",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 19:30:33",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0058",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 13:42:06",
+    "channel": "takeaway",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0059",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 10:55:34",
+    "channel": "grabfood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0060",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 21:38:51",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0061",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 13:53:30",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0062",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 17:52:00",
+    "channel": "shopeefood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0063",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 20:44:15",
+    "channel": "shopeefood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0064",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 12:37:21",
+    "channel": "shopeefood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0065",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 21:21:39",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0066",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 11:40:43",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "refunded",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0067",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 13:23:27",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0068",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-13 13:16:42",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0069",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 16:19:12",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0070",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 18:17:00",
+    "channel": "shopeefood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0071",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 20:41:02",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0072",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 13:10:16",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "cancelled",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0073",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 19:00:16",
+    "channel": "takeaway",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0074",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 17:58:39",
+    "channel": "shopeefood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0075",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 12:34:08",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0076",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 20:02:44",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0077",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 12:07:54",
+    "channel": "TA",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0078",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 12:53:48",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0079",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 17:51:11",
+    "channel": "shopeefood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0080",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 19:33:07",
+    "channel": "DI",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0081",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 11:30:54",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0082",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 18:45:20",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0083",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 12:21:52",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0084",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 19:05:27",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0085",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 20:48:27",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0086",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 17:07:48",
+    "channel": "takeaway",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0087",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 18:19:58",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0088",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 12:26:29",
+    "channel": "grabfood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0089",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 16:28:26",
+    "channel": "grabfood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0090",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 21:03:00",
+    "channel": "DI",
+    "promo_id": "PRM-POTONG10K",
+    "status": "cancelled",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0091",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 17:14:32",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0092",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 14:40:26",
+    "channel": "gofood",
+    "promo_id": "",
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0093",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 17:25:55",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0094",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 19:52:09",
+    "channel": "grabfood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0095",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 19:28:43",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0096",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 13:28:02",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0097",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 19:57:02",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0098",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 12:15:45",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0099",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 12:43:24",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0100",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 20:19:35",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0101",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 10:19:11",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0102",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 18:38:24",
+    "channel": "shopeefood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0103",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 12:51:50",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0104",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 19:08:55",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0105",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 12:27:05",
+    "channel": "shopeefood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0106",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 13:06:53",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0107",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 10:05:01",
+    "channel": "GF",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0108",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-13 20:38:34",
+    "channel": "Dine-In",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0109",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 18:05:33",
+    "channel": "gofood",
+    "promo_id": "",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0110",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 13:04:22",
+    "channel": "grabfood ",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0111",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 18:44:30",
+    "channel": "grabfood",
+    "promo_id": "",
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0112",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 13:25:52",
+    "channel": "takeaway",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0113",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 14:11:31",
+    "channel": "shopeefood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0114",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 13:28:38",
+    "channel": "takeaway",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0115",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 18:23:32",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0116",
+    "outlet_id": "OUT-03",
+    "order_timestamp": "2026-12-14 20:02:38",
+    "channel": "takeaway",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0117",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 10:11:31",
+    "channel": "shopeefood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "ewallet",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0118",
+    "outlet_id": "OUT-02",
+    "order_timestamp": "2026-12-14 19:28:11",
+    "channel": "dine_in",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0119",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 20:54:10",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "cancelled",
+    "payment_method": "debit",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0120",
+    "outlet_id": "OUT-05",
+    "order_timestamp": "2026-12-14 16:35:08",
+    "channel": "gofood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0017",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 14:59:50",
+    "channel": "dine_in",
+    "promo_id": "PRM-POTONG10K",
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0041",
+    "outlet_id": "OUT-01",
+    "order_timestamp": "2026-12-14 18:48:01",
+    "channel": "grabfood",
+    "promo_id": null,
+    "status": "completed",
+    "payment_method": "qris",
+    "batch_date": "2026-12-14"
+  },
+  {
+    "order_id": "ORD-20261214-0083",
+    "outlet_id": "OUT-04",
+    "order_timestamp": "2026-12-14 12:21:52",
+    "channel": "gofood",
+    "promo_id": "PRM-HEMAT20",
+    "status": "completed",
+    "payment_method": "cash",
+    "batch_date": "2026-12-14"
+  }
+]
