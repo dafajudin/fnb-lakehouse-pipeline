@@ -8,6 +8,8 @@
 
 An end-to-end **Food & Beverage (F&B) Data Lakehouse** portfolio project demonstrating automated raw data ingestion to **AWS S3**, **Medallion Architecture** (`Bronze` → `Silver` → `Gold`) in **Databricks Unity Catalog**, a denormalized **One Big Table (OBT)** serving layer, and a lightweight interactive dashboard built with **Google Sheets + Google Apps Script**.
 
+🚀 **Live Demo Dashboard:** [fnb-sales-analytics.dafasirajudin.workers.dev](https://fnb-sales-analytics.dafasirajudin.workers.dev/)
+
 ---
 
 ## 📌 Table of Contents
@@ -18,6 +20,7 @@ An end-to-end **Food & Beverage (F&B) Data Lakehouse** portfolio project demonst
 - [Project Structure](#project-structure)
 - [Data Modeling (Medallion & OBT)](#data-modeling-medallion--obt)
 - [How to Run Locally (S3 Ingestion)](#how-to-run-locally-s3-ingestion)
+- [Live Demo Dashboard](#live-demo-dashboard)
 - [Author](#author)
 
 ---
@@ -77,17 +80,17 @@ The generator produces **24 raw files** across 3 domains (`data/raw/` → `s3://
 fnb-lakehouse-pipeline/
 ├── data/
 │   └── raw/
-│       ├── daily/                  # orders & order_items JSON files (14 files)
-│       ├── master/                 # dim_menus, dim_outlets, dim_promos (3 files)
-│       └── settlement/             # delivery_settlement CSV files (7 files)
+│       ├── daily/                  # Daily order & item transactions (14 JSON files)
+│       ├── master/                 # Dimension data: menus, outlets, promos (3 files)
+│       └── settlement/             # Delivery platform settlements (7 CSV files)
 ├── data_generator/
-│   ├── generate_fnb_data.py
-│   └── upload_to_s3.py             # Automated local-to-S3 uploader using boto3
+│   ├── generate_fnb_data.py        # Dummy F&B dataset generator
+│   └── upload_to_s3.py             # Automated ingestion to AWS S3 (boto3)
 ├── img/
-│   └── project-architecture.png    # Architecture diagram
-├── .env.example                    # Safe template for AWS credentials
-├── .gitignore
-└── README.md
+│   └── project-architecture.png    # End-to-end architecture diagram
+├── .env.example                    # Environment variables template (no secrets)
+├── .gitignore                      # Excludes .env, .venv, and cache files
+└── README.md                       # Project documentation
 ```
 
 ---
@@ -139,6 +142,14 @@ Inside Unity Catalog (`fnb_lakehouse`):
    python data_generator/upload_to_s3.py
    ```
    Expected output: `Total uploaded files: 24` to `s3://fnb-lakehouse-raw-dafa-2026/landing/`.
+
+---
+
+## 📊 Live Demo Dashboard
+
+Explore the interactive F&B sales analytics dashboard (served via **Google Sheets + Google Apps Script**):
+
+- **Dashboard URL:** [https://fnb-sales-analytics.dafasirajudin.workers.dev/](https://fnb-sales-analytics.dafasirajudin.workers.dev/)
 
 ---
 
