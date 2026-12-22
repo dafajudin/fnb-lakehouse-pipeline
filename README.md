@@ -16,15 +16,16 @@ An end-to-end **Food & Beverage (F&B) Data Lakehouse** portfolio project demonst
 - [Architecture Overview](#architecture-overview)
 - [Tech Stack](#tech-stack)
 - [Dataset Overview](#dataset-overview)
-- [Security & Hybrid Cloud Design](#security--hybrid-cloud-design)
+- [Security & Hybrid Cloud Design](#security-hybrid-cloud-design)
 - [Project Structure](#project-structure)
-- [Data Modeling (Medallion & OBT)](#data-modeling-medallion--obt)
+- [Data Modeling (Medallion & OBT)](#data-modeling-medallion-obt)
 - [How to Run Locally (S3 Ingestion)](#how-to-run-locally-s3-ingestion)
 - [Live Demo Dashboard](#live-demo-dashboard)
 - [Author](#author)
 
 ---
 
+<a id="architecture-overview"></a>
 ## 🏗️ Architecture Overview
 
 ![FnB Lakehouse Architecture](img/project-architecture.png)
@@ -36,6 +37,7 @@ An end-to-end **Food & Beverage (F&B) Data Lakehouse** portfolio project demonst
 
 ---
 
+<a id="tech-stack"></a>
 ## 🧰 Tech Stack
 
 | Layer | Technology |
@@ -50,6 +52,7 @@ An end-to-end **Food & Beverage (F&B) Data Lakehouse** portfolio project demonst
 
 ---
 
+<a id="dataset-overview"></a>
 ## 📦 Dataset Overview
 
 The generator produces **24 raw files** across 3 domains (`data/raw/` → `s3://fnb-lakehouse-raw-dafa-2026/landing/`):
@@ -66,6 +69,7 @@ The generator produces **24 raw files** across 3 domains (`data/raw/` → `s3://
 
 ---
 
+<a id="security-hybrid-cloud-design"></a>
 ## 🔐 Security & Hybrid Cloud Design
 
 - **Least-Privilege IAM:** Dedicated IAM user (`fnb-s3-uploader`) attached to a scoped policy (`fnb-s3-landing-uploader-policy`) granting limited `List`, `Read`, and `Write` access only to `fnb-lakehouse-raw-dafa-2026/landing/*`.
@@ -74,6 +78,7 @@ The generator produces **24 raw files** across 3 domains (`data/raw/` → `s3://
 
 ---
 
+<a id="project-structure"></a>
 ## 📁 Project Structure
 
 ```text
@@ -95,6 +100,7 @@ fnb-lakehouse-pipeline/
 
 ---
 
+<a id="data-modeling-medallion-obt"></a>
 ## 🧱 Data Modeling (Medallion & OBT)
 
 Inside Unity Catalog (`fnb_lakehouse`):
@@ -115,6 +121,7 @@ Inside Unity Catalog (`fnb_lakehouse`):
 
 ---
 
+<a id="how-to-run-locally-s3-ingestion"></a>
 ## 🚀 How to Run Locally (S3 Ingestion)
 
 1. **Clone the repository**
@@ -145,6 +152,7 @@ Inside Unity Catalog (`fnb_lakehouse`):
 
 ---
 
+<a id="live-demo-dashboard"></a>
 ## 📊 Live Demo Dashboard
 
 Explore the interactive F&B sales analytics dashboard (served via **Google Sheets + Google Apps Script**):
@@ -153,6 +161,7 @@ Explore the interactive F&B sales analytics dashboard (served via **Google Sheet
 
 ---
 
+<a id="author"></a>
 ## 👤 Author
 
 **Muhammad Dafa Sirajudin**
