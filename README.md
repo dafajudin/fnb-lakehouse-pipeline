@@ -19,7 +19,6 @@ An end-to-end **Food & Beverage (F&B) Data Lakehouse** portfolio project demonst
 - [Security & Hybrid Cloud Design](#security-hybrid-cloud-design)
 - [Project Structure](#project-structure)
 - [Data Modeling (Medallion & OBT)](#data-modeling-medallion-obt)
-- [How to Run Locally (S3 Ingestion)](#how-to-run-locally-s3-ingestion)
 - [Live Demo Dashboard](#live-demo-dashboard)
 - [Author](#author)
 
@@ -118,37 +117,6 @@ Inside Unity Catalog (`fnb_lakehouse`):
      - `promo_order_share` (`promo_orders / completed_orders`)
      - `net_margin_pct` (`estimated_net_margin / gross_sales`)
      - `day_of_week_num`, `day_name`, `obt_refreshed_at`
-
----
-
-<a id="how-to-run-locally-s3-ingestion"></a>
-## 🚀 How to Run Locally (S3 Ingestion)
-
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/dafajudin/fnb-lakehouse-pipeline.git](https://github.com/dafajudin/fnb-lakehouse-pipeline.git)
-   cd fnb-lakehouse-pipeline
-   ```
-
-2. **Install dependencies**
-   ```bash
-   pip install boto3 python-dotenv
-   ```
-
-3. **Configure environment variables**
-   Copy `.env.example` to `.env` and fill in your AWS IAM credentials:
-   ```env
-   AWS_REGION=your_aws_region
-   AWS_ACCESS_KEY_ID=your_aws_access_key_id
-   AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
-   S3_BUCKET=your_s3_bucket_name
-   ```
-
-4. **Upload raw files to AWS S3**
-   ```bash
-   python data_generator/upload_to_s3.py
-   ```
-   Expected output: `Total uploaded files: 24` to `s3://fnb-lakehouse-raw-dafa-2026/landing/`.
 
 ---
 
